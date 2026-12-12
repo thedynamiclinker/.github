@@ -17,3 +17,5 @@
 - [new-human-shell.org](https://github.com/thedynamiclinker/new-human-shell.org)
 - [old-world-books.org](https://github.com/thedynamiclinker/old-world-books.org)
 - [old-world-code.org](https://github.com/thedynamiclinker/old-world-code.org)
+- [logos-demos](https://github.com/thedynamiclinker/logos-demos) — Shared print and ebook production tools.
+- [the-third-mountain](https://github.com/thedynamiclinker/the-third-mountain) — Shared Android release tooling.
