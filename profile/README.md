@@ -17,4 +17,3 @@
 - [the-root-enterprise](https://github.com/thedynamiclinker/the-root-enterprise)
 - [the-third-mountain](https://github.com/thedynamiclinker/the-third-mountain)
 - [thedynamiclinker.com](https://github.com/thedynamiclinker/thedynamiclinker.com)
-- [thedynamiclinker.github.io](https://github.com/thedynamiclinker/thedynamiclinker.github.io)
