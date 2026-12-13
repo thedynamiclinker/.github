@@ -14,7 +14,6 @@
 - [old-world-code.org](https://github.com/thedynamiclinker/old-world-code.org)
 - [the-book-of-us.org](https://github.com/thedynamiclinker/the-book-of-us.org)
 - [the-book-of-we.org](https://github.com/thedynamiclinker/the-book-of-we.org)
-- [the-root-enterprise](https://github.com/thedynamiclinker/the-root-enterprise)
 - [the-third-mountain](https://github.com/thedynamiclinker/the-third-mountain)
 - [thedynamiclinker.com](https://github.com/thedynamiclinker/thedynamiclinker.com)
 - [wethenameless.com](https://github.com/thedynamiclinker/wethenameless.com)
